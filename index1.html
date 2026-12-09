@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>베트남 대학생은 스마트폰을 어떻게 쓰고 있을까?</title>
+<meta name="claude:search" content="베트남 대학생 10명의 스마트폰 사용 설문과 한국 정부 과의존 실태조사 수치를 함께 보여주는 스토리텔링형 데이터 시각화 페이지입니다. 사용 시간, 목적, 알림 관리, 학습 앱을 다룹니다.">
+<style>
+:root{--bg:#f6f8fc;--ink:#17243a;--mut:#64748b;--line:#e2e8f0;--card:#fff;--hi:#2563eb;--lo:#cbd5e1;--navy:#123b70;--warn:#e07b1a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif;line-height:1.7}
+nav{position:sticky;top:0;z-index:5;background:#fffffff2;border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding:8px 12px;justify-content:center}
+nav a{color:var(--navy);text-decoration:none;font-size:13px;font-weight:600;padding:6px 12px;border-radius:99px;white-space:nowrap}
+nav a:hover{background:#eaf2ff}
+header{background:linear-gradient(120deg,#102f59,#2563eb);color:#fff;padding:56px 18px 50px}
+.in,.wrap{max-width:780px;margin:0 auto}
+header small{letter-spacing:.14em;opacity:.8;font-weight:700}
+header h1{font-size:clamp(26px,5vw,40px);line-height:1.3;margin:10px 0 12px}
+header p{margin:0 0 22px;opacity:.93}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.kpi div{background:#ffffff1f;border:1px solid #ffffff33;border-radius:14px;padding:12px;text-align:center}
+.kpi b{display:block;font-size:clamp(22px,5vw,32px)}.kpi span{font-size:12px;opacity:.9}
+.wrap{padding:0 18px 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;margin:18px 0}
+h2{font-size:21px;margin:0 0 4px;color:var(--navy)}
+.q{color:var(--hi);font-weight:700;font-size:13px;letter-spacing:.08em}
+.ins{background:#eff6ff;border-left:4px solid var(--hi);padding:12px 14px;border-radius:8px;margin:16px 0 0;font-weight:500}
+.row{display:grid;grid-template-columns:110px 1fr 44px;gap:10px;align-items:center;margin:9px 0;font-size:14px}
+.bar{height:22px;background:#eef2f7;border-radius:6px;overflow:hidden;display:flex}
+.bar i{display:block;height:100%;background:var(--lo)}.bar i.hi{background:var(--hi)}.bar i.mid{background:#94a3b8}.bar i.warn{background:var(--warn)}
+.row em{font-style:normal;text-align:right;font-weight:700}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--mut);margin:8px 0}
+.legend s{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px;text-decoration:none}
+.ext{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.ext div{background:#fff7e8;border:1px solid #f2d8a9;border-radius:12px;padding:12px;text-align:center}
+.ext div.me{background:#eff6ff;border-color:#bfd5ff}
+.ext b{display:block;font-size:24px;color:#805515}.ext .me b{color:var(--navy)}
+.ext span{font-size:12px;color:var(--mut)}
+.note{font-size:12.5px;color:var(--mut);margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}td{padding:8px 4px;border-bottom:1px solid var(--line)}td:first-child{color:var(--mut);width:90px}
+ol.take{padding-left:20px;margin:10px 0}ol.take li{margin:8px 0}
+footer ul{padding-left:18px;font-size:13px}footer li{margin:5px 0;word-break:break-all}footer a{color:var(--hi)}
+@media(max-width:520px){.row{grid-template-columns:84px 1fr 38px;font-size:13px}.ext{grid-template-columns:1fr}.card{padding:18px}}
+@media print{nav{display:none}.card{break-inside:avoid}}
+</style>
+</head>
+<body>
+<nav><a href="#overview">개요</a><a href="#q1">Q1 사용 시간</a><a href="#q2">Q2 목적</a><a href="#q3">Q3 알림</a><a href="#q4">Q4 학습 앱</a><a href="#end">결론</a><a href="#src">출처</a></nav>
+<header><div class="in">
+<small>DATA STORY · AI 데이터 시각화 기말 과제</small>
+<h1>베트남 대학생은 스마트폰을 어떻게 쓰고 있을까?</h1>
+<p>스마트폰은 공부를 돕는 도구일까, 집중을 빼앗는 방해꾼일까? 직접 모은 설문 응답과 한국의 공식 통계를 함께 읽어 봅니다.</p>
+<div class="kpi"><div><b>10명</b><span>설문 응답</span></div><div><b>80%</b><span>하루 4시간 이상 사용</span></div><div><b>7/10</b><span>학습·검색에 사용</span></div></div>
+</div></header>
+
+<main class="wrap">
+<section class="card" id="overview">
+<h2>설문 개요</h2>
+<table>
+<tr><td>응답 수</td><td>10명 (익명)</td></tr>
+<tr><td>조사 기간</td><td>2026년 12월 9일 (한국 시간 오전 7시 42분~9시 17분)</td></tr>
+<tr><td>대상</td><td>베트남 국적 대학교 3학년. 전공은 국제미래공학부 5명, 데이터콘텐츠 3명, 유아교육 1명, IT 1명</td></tr>
+<tr><td>방법</td><td>온라인 설문. 이름·연락처 등 개인 식별 정보는 받지 않았고 응답자 ID는 이 페이지에 싣지 않았습니다.</td></tr>
+<tr><td>외부 데이터</td><td>과학기술정보통신부 스마트폰 과의존 실태조사 (2025, 2024)</td></tr>
+</table>
+<p class="note">응답 10명 모두 베트남 국적이고 한국 국적 응답은 없습니다. 표본이 매우 작아 결과는 경향을 보여 주는 참고용입니다.</p>
+</section>
+
+<section class="card" id="q1">
+<div class="q">QUESTION 1</div>
+<h2>하루에 스마트폰을 얼마나 오래 쓸까?</h2>
+<div class="bars" data-key="daily"></div>
+<div class="ins">10명 중 8명(80%)이 하루 4시간 이상 스마트폰을 사용하고, 4시간 미만은 2명뿐입니다.</div>
+<div class="ext">
+<div class="me"><b>80%</b><span>이 설문: 하루 4시간 이상 사용 (n=10)</span></div>
+<div><b>22.7%</b><span>한국 전체 과의존 위험군 (2025)</span></div>
+<div><b>34.0%</b><span>한국 20대 과의존 위험군 (2024)</span></div>
+</div>
+<p class="note">한국 수치는 '과의존 위험군 비율'이고 이 설문은 '사용 시간'이라 측정 방식이 다릅니다. 같은 척도의 직접 비교가 아니라 배경 정보로 봐 주세요.</p>
+</section>
+
+<section class="card" id="q2">
+<div class="q">QUESTION 2</div>
+<h2>무엇을 하려고 스마트폰을 쓸까? (복수 선택)</h2>
+<div class="bars" data-key="purpose"></div>
+<div class="ins">'학습·검색'이 10명 중 7명으로 가장 많이 꼽혔고, 업무·SNS는 각각 4명, 동영상은 2명입니다.</div>
+<p class="note">이 집단에게 스마트폰은 먼저 공부와 업무 도구입니다. 한국 20대에서는 숏폼 등 영상 이용이 과의존을 키운다는 분석이 있어, 목적별로 보면 양상이 다를 수 있습니다.</p>
+</section>
+
+<section class="card" id="q3">
+<div class="q">QUESTION 3</div>
+<h2>공부할 때 알림을 끄면 폰을 덜 볼까?</h2>
+<div class="legend"><span><s style="background:var(--hi)"></s>거의 안 봄·가끔</span><span><s style="background:#94a3b8"></s>보통</span><span><s style="background:var(--warn)"></s>자주</span></div>
+<div class="bars" data-key="notif" data-stack="1"></div>
+<div class="ins">알림을 끈 5명은 모두 공부 중 폰을 '거의 안 보거나 가끔'만 확인했고, 알림을 평소 설정 그대로 둔 2명은 '보통'과 '자주'로 갈렸습니다.</div>
+<p class="note">'알림 오면 바로 확인'(2명)은 한 명은 가끔, 한 명은 자주로 엇갈렸습니다. 10명의 관찰이므로 인과관계를 말할 수는 없지만, 알림을 꺼 둔 사람이 폰을 덜 확인하는 경향이 보입니다.</p>
+</section>
+
+<section class="card" id="q4">
+<div class="q">QUESTION 4</div>
+<h2>학습용 앱을 활용할까?</h2>
+<div class="bars" data-key="apps"></div>
+<div class="ins">10명 중 8명이 학습 앱을 '가끔' 이상 사용하고, '전혀 안 씀'은 1명입니다. 사용 빈도가 높은 사람은 1명뿐입니다.</div>
+</section>
+
+<section class="card" id="end">
+<h2>결론</h2>
+<ol class="take">
+<li><b>많이 쓰지만 목적은 학습이 먼저입니다.</b> 10명 중 8명이 하루 4시간 이상 쓰는데, 가장 많은 목적은 학습·검색(7명)입니다.</li>
+<li><b>알림 관리가 열쇠일 수 있습니다.</b> 알림을 끈 5명은 모두 공부 중 폰 확인이 적었습니다.</li>
+<li><b>학습 앱은 보조 도구 수준입니다.</b> 대부분 '가끔' 쓰는 정도로, 학습 전용 기능을 더 활용할 여지가 있습니다.</li>
+</ol>
+<p>스마트폰 사용 시간 자체보다 <b>어떻게 쓰는가</b>가 학습 집중에 더 중요할 수 있다는 가설을 세워 볼 수 있습니다.</p>
+<p class="note">한계: 응답 10명, 한국 응답 없음. 5점 척도(집중도·학습 효율) 문항은 10명 전원이 같은 값(1점)으로 답해 신뢰하기 어려워 분석에서 제외했습니다. 자유 서술 응답은 개인정보 보호를 위해 싣지 않았습니다.</p>
+</section>
+
+<footer class="card" id="src">
+<h2 style="font-size:17px">데이터 출처</h2>
+<ul>
+<li>직접 조사: 대학생 스마트폰 사용 설문 (n=10, 2026.12.09, 익명)</li>
+<li>과학기술정보통신부·한국지능정보사회진흥원, 「2025년 스마트폰 과의존 실태조사」: 과의존 위험군 22.7%, 고위험군 4.1%. <a href="https://www.mt.co.kr/tech/2026/03/27/2026032710122977237" target="_blank" rel="noopener">머니투데이 보도</a>, <a href="https://eiec.kdi.re.kr/policy/materialView.do?num=278528" target="_blank" rel="noopener">KDI 경제정보센터</a></li>
+<li>과학기술정보통신부, 「2024 스마트폰 과의존 실태조사」: 20대 과의존 위험군 34.0%. <a href="https://cfe.org/aFiles/2025/f_seminar_1758786813.pdf" target="_blank" rel="noopener">인용 자료(PDF)</a></li>
+</ul>
+</footer>
+</main>
+
+<script>
+const D={
+ daily:{rows:[["2시간 미만",1],["2–4시간",1],["4–6시간",6],["6–8시간",1],["8시간 초과",1]],hi:[2,3,4]},
+ purpose:{rows:[["학습·검색",7],["업무·일정",4],["SNS·메신저",4],["동영상",2],["게임",0]],hi:[0]},
+ apps:{rows:[["자주 사용",1],["가끔 사용",7],["거의 안 씀",1],["전혀 안 씀",1]],hi:[0,1]},
+ notif:{rows:[["알림 끔",[5,0,0]],["무음 모드",[1,0,0]],["평소 설정",[0,1,1]],["알림 오면 확인",[1,0,1]]]}
+};
+const N=10,C=["hi","mid","warn"];
+document.querySelectorAll(".bars").forEach(el=>{
+ const d=D[el.dataset.key];
+ if(el.dataset.stack){
+  el.innerHTML=d.rows.map(r=>{const t=r[1].reduce((a,b)=>a+b,0);return `<div class="row"><span>${r[0]}</span><div class="bar">${r[1].map((v,i)=>v?`<i class="${C[i]}" style="width:${v/t*100}%"></i>`:"").join("")}</div><em>${t}명</em></div>`}).join("");
+ }else{
+  el.innerHTML=d.rows.map((r,i)=>`<div class="row"><span>${r[0]}</span><div class="bar"><i class="${d.hi.includes(i)?'hi':''}" style="width:${r[1]/N*100}%"></i></div><em>${r[1]}명</em></div>`).join("");
+ }
+});
+</script>
+</body>
+</html>
